@@ -1,0 +1,1 @@
+# ist_trading_app
